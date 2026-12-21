@@ -6,7 +6,7 @@ class App(BaseHTTPRequestHandler):
         <html>
         <head><title>GitOps Demo</title></head>
         <body>
-        <h1>Hello from Kubernetes!</h1>
+        <h1>GitOps version 2 successfully deployed!</h1>
         <p>Application deployed using GitOps and ArgoCD.</p>
         </body>
         </html>
